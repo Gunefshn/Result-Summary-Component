@@ -154,3 +154,27 @@ body {
   border-radius: 50px;
   margin-bottom: 30px;
 }
+/* DESKTOP */
+@media (width >= 1024px) {
+  .container {
+    max-width: 736px;
+    flex-direction: row;
+    border-radius: 32px;
+  }
+  .result-section {
+    max-width: 368px;
+    padding: 38px 54px 46px 54px;
+  }
+  .result-title {
+    font-size: 24px;
+  }
+  .result-section h2 {
+    font-size: 32px;
+  }
+  .result-section p {
+    font-size: 18px;
+  }
+  .summary-section {
+    width: 100%;
+  }
+}
